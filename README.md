@@ -42,7 +42,7 @@ The objective is to help business stakeholders make data-driven decisions regard
 - Revenue by Pizza Size
 - Orders by Weekday
 - Orders by Hour
-- Bottom 8 Pizzas by Revenue
+- Top 8 Pizzas by Revenue
 
 ---
 
